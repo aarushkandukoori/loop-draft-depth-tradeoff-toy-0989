@@ -1,0 +1,14 @@
+{
+  "alpha_d2": 0.7864,
+  "alpha_d8": 0.995,
+  "tau_d4_k6": 5.874,
+  "tau_d8_k6": 6.897,
+  "speedup_d4_k6": 2.231,
+  "speedup_d8_k6": 2.09,
+  "best_depth": 6,
+  "best_window": 10,
+  "best_speedup": 2.366,
+  "sampler_tv_check": 0.004,
+  "target_depth": 32,
+  "verify_beta": 0.05
+}
